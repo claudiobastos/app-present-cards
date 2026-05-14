@@ -1,0 +1,103 @@
+:root,
+[data-theme='serenity-water'] {
+  --pf-surface: #fbf9f4;
+  --pf-surface-container: #f0eee9;
+  --pf-surface-card: #ffffff;
+  --pf-on-surface: #1b1c19;
+  --pf-on-surface-muted: #41484a;
+  --pf-primary: #44636d;
+  --pf-on-primary: #ffffff;
+  --pf-primary-soft: #7b9ba6;
+  --pf-secondary: #83523e;
+  --pf-secondary-soft: #febda4;
+  --pf-tertiary: #5b6241;
+  --pf-outline: #c1c7ca;
+  --pf-writing-line: rgba(27, 28, 25, 0.18);
+  --pf-shadow: 0 18px 40px rgba(68, 99, 109, 0.12);
+  --pf-print-ink: #1a1a1a;
+}
+
+[data-theme='grounded-earth'] {
+  --pf-surface: #f6f0e8;
+  --pf-surface-container: #ebe2d7;
+  --pf-surface-card: #fffaf5;
+  --pf-on-surface: #2a211c;
+  --pf-on-surface-muted: #5c4f46;
+  --pf-primary: #8b5a45;
+  --pf-on-primary: #ffffff;
+  --pf-primary-soft: #c58b74;
+  --pf-secondary: #5f6b47;
+  --pf-secondary-soft: #c8d1a8;
+  --pf-tertiary: #7d8461;
+  --pf-outline: #c9bfb4;
+  --pf-writing-line: rgba(42, 33, 28, 0.2);
+  --pf-shadow: 0 16px 36px rgba(139, 90, 69, 0.14);
+  --pf-print-ink: #1f1a16;
+}
+
+[data-theme='morning-clarity'] {
+  --pf-surface: #faf9ff;
+  --pf-surface-container: #ece8ff;
+  --pf-surface-card: #ffffff;
+  --pf-on-surface: #1f2430;
+  --pf-on-surface-muted: #4b5160;
+  --pf-primary: #5c5f8a;
+  --pf-on-primary: #ffffff;
+  --pf-primary-soft: #c9b8ff;
+  --pf-secondary: #c6a04a;
+  --pf-secondary-soft: #f3e2b0;
+  --pf-tertiary: #7a8499;
+  --pf-outline: #d7d3ea;
+  --pf-writing-line: rgba(31, 36, 48, 0.16);
+  --pf-shadow: 0 14px 32px rgba(92, 95, 138, 0.12);
+  --pf-print-ink: #1a1d26;
+}
+
+[data-theme='urban-neutral'] {
+  --pf-surface: #f3f4f6;
+  --pf-surface-container: #e4e6ea;
+  --pf-surface-card: #ffffff;
+  --pf-on-surface: #1b1f24;
+  --pf-on-surface-muted: #4a5560;
+  --pf-primary: #2f3a45;
+  --pf-on-primary: #f8fafc;
+  --pf-primary-soft: #5f7388;
+  --pf-secondary: #0f766e;
+  --pf-secondary-soft: #99f6e4;
+  --pf-tertiary: #64748b;
+  --pf-outline: #cbd5e1;
+  --pf-writing-line: rgba(27, 31, 36, 0.2);
+  --pf-shadow: 0 12px 28px rgba(15, 23, 42, 0.12);
+  --pf-print-ink: #111827;
+}
+
+[data-theme='compassion-light'] {
+  --pf-surface: #fff8f3;
+  --pf-surface-container: #ffe8dc;
+  --pf-surface-card: #ffffff;
+  --pf-on-surface: #2b1f1a;
+  --pf-on-surface-muted: #6a524a;
+  --pf-primary: #c96f53;
+  --pf-on-primary: #ffffff;
+  --pf-primary-soft: #f6b89f;
+  --pf-secondary: #7a5a83;
+  --pf-secondary-soft: #e7d4ef;
+  --pf-tertiary: #9c6b5c;
+  --pf-outline: #f0cfc0;
+  --pf-writing-line: rgba(43, 31, 26, 0.18);
+  --pf-shadow: 0 16px 34px rgba(201, 111, 83, 0.12);
+  --pf-print-ink: #221814;
+}
+
+html[data-print-density='low'] {
+  --pf-print-muted: #333333;
+}
+
+html[data-print-density='standard'],
+html:not([data-print-density]) {
+  --pf-print-muted: #1a1a1a;
+}
+
+html[data-print-density='emotional'] {
+  --pf-print-muted: #2a2430;
+}
